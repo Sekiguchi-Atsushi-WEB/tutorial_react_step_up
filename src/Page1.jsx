@@ -1,4 +1,4 @@
-import { Link } from "react-router-dom";
+import { Link, Outlet } from "react-router-dom";
 
 export const Page1 = () => {
   return (
@@ -9,6 +9,7 @@ export const Page1 = () => {
         <span> </span>
         <Link to="/page1/detail-b">詳細B</Link>
       </nav>
+      <Outlet />
     </div>
   );
 };
